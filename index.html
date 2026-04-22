@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mehmonxona "Oltin Darvoza" - Asosiy sahifa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">Oltin <span>Darvoza</span></div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Bosh sahifa</a></li>
+                <li><a href="#menu">Menyu</a></li>
+                <li><a href="#about">Biz haqimizda</a></li>
+                <li><a href="#gallery">Galereya</a></li>
+                <li><a href="#contact">A'loqa</a></li>
+            </ul>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>O'zbekistonning eng yaxshi taomlari</h1>
+            <p>Bizning mehmonxonamizda an'anaviy o'zbek taomlari va zamonaviy oshxona birlashtirilgan. Mehmonlarimiz uchun eng sifatli xizmat va mazali taomlar.</p>
+            <a href="#menu" class="btn-primary">Menyuni ko'rish</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <i class="fas fa-utensils"></i>
+                    <h3> sifatli taomlar</h3>
+                    <p>Faqat eng so'nggi va sifatli mahsulotlardan tayyorlanadi</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-truck"></i>
+                    <h3>Yetkazib berish</h3>
+                    <p>Tehappaytda va bepul yetkazib berish xizmati</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-star"></i>
+                    <h3>Sifat kafolati</h3>
+                    <p>Mijozlarimiz 100% mamnun</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu" id="menu">
+        <div class="container">
+            <h2 class="section-title">Bizning Menu</h2>
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-category="all">Hammasi</button>
+                <button class="tab-btn" data-category="soup">Suyuq taomlar</button>
+                <button class="tab-btn" data-category="main">Asosiy taomlar</button>
+                <button class="tab-btn" data-category="salad">Salatlar</button>
+                <button class="tab-btn" data-category="drink">Ichimliklar</button>
+            </div>
+            <div class="menu-grid" id="menuGrid"></div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-img">
+                    <div class="img-placeholder">🍽️</div>
+                </div>
+                <div class="about-text">
+                    <h2>Biz haqimizda</h2>
+                    <p>"Oltin Darvoza" mehmonxonasi 2010-yildan buyon o'zbek mehmonxona san'atini rivojlantirib kelmoqda. Bizning oshpazlarimiz an'anaviy retseptlarni zamonaviy usulda tayyorlaydi.</p>
+                    <p>Biz har doim sifatli mahsulotlar va a'lo xizmatni tanlaymiz. Mehmonlarimizni oilaviy muhitda qabul qilishdan xursandmiz.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="number">14+</span>
+                            <span class="label">Yillik tajriba</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">50+</span>
+                            <span class="label">Turli taomlar</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">10000+</span>
+                            <span class="label">Mamnun mijozlar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Galereya</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">🍖</div>
+                <div class="gallery-item">🥘</div>
+                <div class="gallery-item">🍲</div>
+                <div class="gallery-item">🥗</div>
+                <div class="gallery-item">🍜</div>
+                <div class="gallery-item">🍰</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Bog'lanish</h2>
+            <div class="contact-content">
+                <form class="contact-form" id="bookingForm">
+                    <h3>Stol bron qilish</h3>
+                    <input type="text" placeholder="Ismingiz" required>
+                    <input type="tel" placeholder="Telefon raqamingiz" required>
+                    <input type="date" required>
+                    <input type="time" required>
+                    <input type="number" placeholder="Mehmonlar soni" min="1" max="20" required>
+                    <button type="submit" class="btn-primary">Bron qilish</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Manzil</h4>
+                            <p>Toshkent, Amir Temur ko'chasi 45</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p>+998 90 123-45-67</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Ish vaqti</h4>
+                            <p>Har kuni: 09:00 - 23:00</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@oltindarvoza.uz</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Oltin <span>Darvoza</span></h3>
+                    <p>O'zbekistonning eng yaxshi taomlari. Bizning mehmonxonamizga xush kelibsiz!</p>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Tezhavolalar</h4>
+                    <a href="#">Bosh sahifa</a>
+                    <a href="#menu">Menyu</a>
+                    <a href="#about">Biz haqimizda</a>
+                    <a href="#contact">A'loqa</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Menyu</h4>
+                    <a href="#">Suyuq taomlar</a>
+                    <a href="#">Asosiy taomlar</a>
+                    <a href="#">Salatlar</a>
+                    <a href="#">Ichimliklar</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 "Oltin Darvoza". Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Savat</h3>
+                <button class="close-cart" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p>Savat bo'sh</p>
+            </div>
+            <div class="cart-total">
+                <span>Jami:</span>
+                <span class="total-price">0 so'm</span>
+            </div>
+            <button class="btn-primary checkout-btn">Buyurtma berish</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
